@@ -5,7 +5,7 @@
   "download_url": "https://github.com/atakanau/quick-demo-importer/releases/download/v1.0.0/quick-demo-importer.zip",
   "homepage": "https://en.programs.com.tr/2026/10/one-click-quick-demo-importer-wp-plugin.html",
   "requires": "6.0",
-  "tested": "6.7",
+  "tested": "7.2",
   "requires_php": "8.0",
   "author": "Atakan Au",
   "sections": {
