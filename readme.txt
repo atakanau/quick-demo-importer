@@ -1,6 +1,6 @@
-=== Quick Demo Importer ===
-Contributors: myauthorname
-Donate link: https://example.com/donate/
+﻿=== Quick Demo Importer ===
+Contributors: atakanau
+Donate link: https://buymeacoffee.com/atakanau
 Tags: demo import, content import, theme demo, wxr, onboarding
 Requires at least: 6.0
 Tested up to: 6.7
@@ -39,9 +39,9 @@ The plugin does not send personal data to third parties by itself. Remote ZIP or
 
 == Installation ==
 
-1. Upload the `quick-demo-importer` folder to `/wp-content/plugins/`, or install the ZIP via **Plugins → Add New**.
+1. Upload the `quick-demo-importer` folder to `/wp-content/plugins/`, or install the ZIP via **Plugins â†’ Add New**.
 2. Activate the plugin through the **Plugins** screen.
-3. Open **Tools → Demo Importer**.
+3. Open **Tools â†’ Demo Importer**.
 4. If prompted, install and activate **WordPress Importer**.
 5. Select a bundled demo profile, or import a custom profile JSON, then run the pipeline.
 
@@ -84,4 +84,4 @@ Initial public release.
 
 == Arbitrary section ==
 
-Pipeline steps are executed in the order defined in each profile’s `config.json`. A failed step stops the remaining steps.
+Pipeline steps are executed in the order defined in each profileâ€™s `config.json`. A failed step stops the remaining steps.
