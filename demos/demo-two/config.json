@@ -1,0 +1,29 @@
+{
+  "name": "Demo Two",
+  "description": "Sample pipeline with content import, setup, and a custom PHP task.",
+  "pipeline": [
+    {
+      "step": "install_theme",
+      "slug": "twentytwentyfour"
+    },
+    {
+      "step": "install_plugin",
+      "slug": "disable-admin-notices"
+    },
+    {
+      "step": "import_content",
+      "content_file": "content.xml",
+      "content_url": "",
+      "fetch_attachments": true,
+      "rewrite_urls": true
+    },
+    {
+      "step": "apply_setup",
+      "show_on_front": "posts"
+    },
+    {
+      "step": "run_task",
+      "name": "annotate_sample_post"
+    }
+  ]
+}

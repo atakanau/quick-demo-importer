@@ -1,0 +1,18 @@
+{
+  "name": "Demo One",
+  "description": "Minimal pipeline: one theme and two plugins only.",
+  "pipeline": [
+    {
+      "step": "install_theme",
+      "slug": "twentynineteen"
+    },
+    {
+      "step": "install_plugin",
+      "slug": "classic-editor"
+    },
+    {
+      "step": "install_plugin",
+      "slug": "classic-widgets"
+    }
+  ]
+}

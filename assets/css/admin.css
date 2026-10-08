@@ -1,0 +1,32 @@
+.qdimp-panel{margin-top:16px}
+.qdimp-panel.card{padding:12px 16px 16px}
+.qdimp-demo-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.qdimp-demo-card{width:280px;padding:12px 16px 16px;margin:0;box-sizing:border-box}
+.qdimp-demo-card .qdimp-demo-name{margin:0 0 6px;font-size:1.1em}
+.qdimp-demo-card .description{margin:0 0 10px;min-height:2.2em}
+.qdimp-steps{width:100%;max-width:none;box-sizing:border-box;padding:8px 12px 12px;margin-top:12px}
+.qdimp-steps-list{margin:0 0 12px;padding:0;list-style:none}
+.qdimp-step{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #dcdcde;line-height:1.35;font-size:13px}
+.qdimp-step:last-child{border-bottom:none}
+.qdimp-step-status{flex:0 0 18px;width:18px;height:18px;font-size:18px;color:#a7aaad;animation:none}
+.qdimp-step.is-running .qdimp-step-status{color:#2271b1;animation:qdimp-spin 1s linear infinite}
+.qdimp-step.is-success .qdimp-step-status{color:#00a32a;animation:none}
+.qdimp-step.is-error .qdimp-step-status{color:#d63638;animation:none}
+.qdimp-step-label{flex:0 1 auto;white-space:nowrap;font-weight:600}
+.qdimp-step-description{flex:1 1 auto;margin:0;color:#646970;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qdimp-step-message{flex:0 1 42%;margin:0;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+.qdimp-step.is-success .qdimp-step-message{color:#00a32a}
+.qdimp-step.is-error .qdimp-step-message{color:#d63638}
+.qdimp-step-message[hidden]{display:none!important}
+.qdimp-actions{margin:0;padding-top:4px}
+.qdimp-status-message{margin-top:10px;font-weight:500}
+.qdimp-status-message.is-success{color:#00a32a}
+.qdimp-status-message.is-error{color:#d63638}
+@keyframes qdimp-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.qdimp-badge{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#dcdcde;color:#1d2327;font-size:11px;font-weight:600;vertical-align:middle}
+#qdimp-profile-json{width:100%;max-width:100%;font-family:Consolas,Monaco,monospace;font-size:12px}
+#qdimp-custom-profile{margin-top:16px}
+
+.qdimp-demo-card .qdimp-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.qdimp-delete-profile{color:#b32d2e!important}

@@ -1,0 +1,57 @@
+{
+  "name": "Demo Three",
+  "description": "Tutorial profile: every step type — theme, plugins (incl. zip URL + inactive install), media, WXR, setup, tasks.",
+  "pipeline": [
+    {
+      "step": "install_theme",
+      "slug": "twentytwentythree"
+    },
+    {
+      "step": "install_plugin",
+      "slug": "hello-dolly",
+      "activate": false
+    },
+    {
+      "step": "install_plugin",
+      "slug": "debug-bar",
+      "zip_url": "https://downloads.wordpress.org/plugin/debug-bar.latest-stable.zip"
+    },
+    {
+      "step": "import_media",
+      "directory": "images"
+    },
+    {
+      "step": "import_content",
+      "content_file": "content.xml",
+      "content_url": "",
+      "fetch_attachments": false,
+      "rewrite_urls": true
+    },
+    {
+      "step": "apply_setup",
+      "show_on_front": "page",
+      "page_on_front": "welcome",
+      "page_for_posts": "notes",
+      "site_icon": "demo-three-icon",
+      "custom_logo": "demo-three-logo",
+      "options": {
+        "blogname": "Demo Three Lab",
+        "blogdescription": "Minimal multi-step pipeline sample",
+        "permalink_structure": "/%postname%/",
+        "posts_per_page": 5,
+        "date_format": "Y-m-d",
+        "time_format": "H:i",
+        "blog_public": 0,
+        "default_comment_status": "closed"
+      }
+    },
+    {
+      "step": "run_task",
+      "name": "cleanup_default_content"
+    },
+    {
+      "step": "run_task",
+      "name": "pin_welcome_note"
+    }
+  ]
+}
