@@ -3,7 +3,7 @@
  * Plugin Name:       Quick Demo Importer
  * Plugin URI:        https://en.programs.com.tr/2026/10/one-click-quick-demo-importer-wp-plugin.html
  * Description:       Import demo profiles into WordPress with a flexible pipeline (themes, plugins, media, content, and setup).
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      8.0
  * Author:            Atakan Au
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'QDIMP_VERSION', '1.0.0' );
+define( 'QDIMP_VERSION', '1.0.1' );
 define( 'QDIMP_PLUGIN_FILE', __FILE__ );
 define( 'QDIMP_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'QDIMP_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -51,4 +51,3 @@ add_action(
 		new QDIMP_GitHub_Updater( QDIMP_PLUGIN_FILE, 'atakanau', 'quick-demo-importer', 'releases-meta' );
 	}
 );
-
