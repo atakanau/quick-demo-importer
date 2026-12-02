@@ -1,0 +1,138 @@
+{
+	"name": "Atakan Au Complete Demo - WooCommerce Content",
+	"description": "WooCommerce categories, 20 simple products with AU-XXX-NNN SKUs, CRUD/lookup sync, fictional customers, sample orders, and catalog/idempotency tasks.",
+	"pipeline": [
+		{
+			"step": "install_plugin",
+			"slug": "woocommerce"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "contact-form-7"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "product-price-enquiry-quote-request-contact-form"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "automatically-hierarchic-categories-in-menu"
+		},
+		{
+			"step": "install_plugin",
+			"zip_url": "https://www.dropbox.com/scl/fi/9kwis4tkoy6h2ouj6zcmd/automatically-hierarchic-categories-lite-v1.0.1.zip?rlkey=4fl1sul8av755zy77fq78xaf5&st=b1bkz1l8&dl=1",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "auto-import-products-cart-dragdropfile",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "order-product-picking-for-woocommerce",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "product-return-requests-for-woocommerce"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "block-gallery-to-carousel-lightbox"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "dilbaz-localization-tool",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "css-chat-button",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "fulfillment-3pl-lightweight",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "first-graders-toolbox",
+			"activate": false
+		},
+		{
+			"step": "install_plugin",
+			"slug": "import-cdn-remote-images",
+			"activate": false
+		},
+		{
+			"step": "import_media",
+			"directory": "images"
+		},
+		{
+			"step": "import_content",
+			"content_file": "content.xml"
+		},
+		{
+			"step": "run_task",
+			"name": "sync_demo_products_lookup"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_demo_customers"
+		},
+		{
+			"step": "run_task",
+			"name": "create_demo_orders"
+		},
+		{
+			"step": "run_task",
+			"name": "generate_product_catalog"
+		},
+		{
+			"step": "run_task",
+			"name": "verify_woocommerce_data"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_cart_import_demo_page"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_order_picking_demo_page"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_price_enquiry_demo"
+		},
+		{
+			"step": "import_content",
+			"content_file": "content-menu-demo.xml"
+		},
+		{
+			"step": "run_task",
+			"name": "ensure_demo_category_menu_page"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_gallery_lightbox_demo_post"
+		},
+		{
+			"step": "run_task",
+			"name": "configure_primary_menu"
+		},
+		{
+			"step": "install_plugin",
+			"slug": "auto-gallery-image-sync"
+		},
+		{
+			"step": "import_media",
+			"directory": "images"
+		},
+		{
+			"step": "run_task",
+			"name": "prepare_image_sync_media"
+		}
+	]
+}

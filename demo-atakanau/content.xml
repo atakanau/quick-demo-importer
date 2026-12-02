@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Atakan Au Electronics Store Demo</title>
+	<link>http://example.local</link>
+	<description>WooCommerce electronics demo catalog</description>
+	<pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.local</wp:base_site_url>
+	<wp:base_blog_url>http://example.local</wp:base_blog_url>
+
+	<!-- 18 product_cat terms: 2 top-level, 7 mid-level, 9 leaf categories -->
+	<!-- Electronics branch: 1 top-level, 4 mid-level, 5 leaf categories -->
+	<wp:term><wp:term_id>101</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[electronics]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Electronics]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>102</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[computing]]></wp:term_slug><wp:term_parent><![CDATA[electronics]]></wp:term_parent><wp:term_name><![CDATA[Computing]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>103</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[laptops]]></wp:term_slug><wp:term_parent><![CDATA[computing]]></wp:term_parent><wp:term_name><![CDATA[Laptops]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>104</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[tablets]]></wp:term_slug><wp:term_parent><![CDATA[computing]]></wp:term_parent><wp:term_name><![CDATA[Tablets]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>105</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[mobile]]></wp:term_slug><wp:term_parent><![CDATA[electronics]]></wp:term_parent><wp:term_name><![CDATA[Mobile]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>106</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[smartphones]]></wp:term_slug><wp:term_parent><![CDATA[mobile]]></wp:term_parent><wp:term_name><![CDATA[Smartphones]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>107</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[audio]]></wp:term_slug><wp:term_parent><![CDATA[electronics]]></wp:term_parent><wp:term_name><![CDATA[Audio]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>108</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[headphones]]></wp:term_slug><wp:term_parent><![CDATA[audio]]></wp:term_parent><wp:term_name><![CDATA[Headphones]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>109</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[speakers]]></wp:term_slug><wp:term_parent><![CDATA[audio]]></wp:term_parent><wp:term_name><![CDATA[Speakers]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>117</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[displays]]></wp:term_slug><wp:term_parent><![CDATA[electronics]]></wp:term_parent><wp:term_name><![CDATA[Displays]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>118</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[monitors]]></wp:term_slug><wp:term_parent><![CDATA[displays]]></wp:term_parent><wp:term_name><![CDATA[Monitors]]></wp:term_name></wp:term>
+
+	<!-- Accessories branch: 1 top-level, 3 mid-level, 4 leaf categories -->
+	<wp:term><wp:term_id>110</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[accessories]]></wp:term_slug><wp:term_parent><![CDATA[]]></wp:term_parent><wp:term_name><![CDATA[Accessories]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>111</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[power]]></wp:term_slug><wp:term_parent><![CDATA[accessories]]></wp:term_parent><wp:term_name><![CDATA[Power]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>112</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[chargers]]></wp:term_slug><wp:term_parent><![CDATA[power]]></wp:term_parent><wp:term_name><![CDATA[Chargers]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>113</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[connectivity]]></wp:term_slug><wp:term_parent><![CDATA[accessories]]></wp:term_parent><wp:term_name><![CDATA[Connectivity]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>114</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[usb-hubs]]></wp:term_slug><wp:term_parent><![CDATA[connectivity]]></wp:term_parent><wp:term_name><![CDATA[USB Hubs]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>115</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[protection]]></wp:term_slug><wp:term_parent><![CDATA[accessories]]></wp:term_parent><wp:term_name><![CDATA[Protection]]></wp:term_name></wp:term>
+	<wp:term><wp:term_id>116</wp:term_id><wp:term_taxonomy>product_cat</wp:term_taxonomy><wp:term_slug><![CDATA[cases-sleeves]]></wp:term_slug><wp:term_parent><![CDATA[protection]]></wp:term_parent><wp:term_name><![CDATA[Cases & Sleeves]]></wp:term_name></wp:term>
+
+	<!-- Simple product type term -->
+	<wp:term><wp:term_id>201</wp:term_id><wp:term_taxonomy>product_type</wp:term_taxonomy><wp:term_slug><![CDATA[simple]]></wp:term_slug><wp:term_name><![CDATA[simple]]></wp:term_name></wp:term>
+
+	<!-- 20 Simple Products (1001..1020, SKU: AU-XXX-NNN, no images) -->
+	<item>
+		<title><![CDATA[Atlas Pro 15 Laptop]]></title>
+		<wp:post_id>1001</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[atlas-pro-15-laptop]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1001]]></guid>
+		<content:encoded><![CDATA[High-performance 15-inch laptop built for daily engineering, multitasking, and portable productivity.]]></content:encoded>
+		<excerpt:encoded><![CDATA[15-inch performance laptop with SKU AU-LAP-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="laptops"><![CDATA[Laptops]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-LAP-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[1299.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[1299.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[25]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[NovaBook Air 14]]></title>
+		<wp:post_id>1002</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[novabook-air-14]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1002]]></guid>
+		<content:encoded><![CDATA[Lightweight 14-inch aluminum notebook designed for travel, hybrid work, and all-day battery life.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Ultralight 14-inch notebook with SKU AU-LAP-002.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="laptops"><![CDATA[Laptops]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-LAP-002]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[999.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[999.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[WorkMate 16 Laptop]]></title>
+		<wp:post_id>1003</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[workmate-16-laptop]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1003]]></guid>
+		<content:encoded><![CDATA[Wide-screen 16-inch workstation laptop tailored for spreadsheets, creative suites, and office workflows.]]></content:encoded>
+		<excerpt:encoded><![CDATA[16-inch business laptop with SKU AU-LAP-003.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="laptops"><![CDATA[Laptops]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-LAP-003]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[1449.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[1449.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[18]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[CoreBook Essential 15]]></title>
+		<wp:post_id>1004</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[corebook-essential-15]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1004]]></guid>
+		<content:encoded><![CDATA[Reliable everyday 15-inch laptop offering balanced speed, quiet cooling, and essential ports.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Everyday 15-inch laptop with SKU AU-LAP-004.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="laptops"><![CDATA[Laptops]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-LAP-004]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[749.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[749.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[40]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Tab Pro 11]]></title>
+		<wp:post_id>1005</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tab-pro-11]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1005]]></guid>
+		<content:encoded><![CDATA[Crisp 11-inch tablet with high-refresh display for media playback, reading, and stylus note-taking.]]></content:encoded>
+		<excerpt:encoded><![CDATA[11-inch pro tablet with SKU AU-TAB-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="tablets"><![CDATA[Tablets]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-TAB-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[649.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[649.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[22]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Tab Air 10]]></title>
+		<wp:post_id>1006</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tab-air-10]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1006]]></guid>
+		<content:encoded><![CDATA[Slim 10-inch tablet crafted for streaming, browsing, and light mobile productivity on the move.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Slim 10-inch tablet with SKU AU-TAB-002.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="tablets"><![CDATA[Tablets]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-TAB-002]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[449.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[449.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[35]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[NoteTab 12]]></title>
+		<wp:post_id>1007</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[notetab-12]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1007]]></guid>
+		<content:encoded><![CDATA[Large-canvas 12-inch digital notebook tablet ideal for sketching, document review, and split-screen work.]]></content:encoded>
+		<excerpt:encoded><![CDATA[12-inch note tablet with SKU AU-TAB-003.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="tablets"><![CDATA[Tablets]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-TAB-003]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[799.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[799.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[15]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Tab Mini 8]]></title>
+		<wp:post_id>1008</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tab-mini-8]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1008]]></guid>
+		<content:encoded><![CDATA[Pocket-friendly 8-inch compact tablet built for e-books, navigation, and quick field checklists.]]></content:encoded>
+		<excerpt:encoded><![CDATA[8-inch compact tablet with SKU AU-TAB-004.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="tablets"><![CDATA[Tablets]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-TAB-004]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[299.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[299.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[50]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Nova X5 Smartphone]]></title>
+		<wp:post_id>1009</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[nova-x5-smartphone]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1009]]></guid>
+		<content:encoded><![CDATA[Flagship-class smartphone featuring an AMOLED display, multi-lens camera system, and fast wireless charging.]]></content:encoded>
+		<excerpt:encoded><![CDATA[AMOLED smartphone with SKU AU-PHN-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="smartphones"><![CDATA[Smartphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-PHN-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[899.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[899.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[32]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Atlas One Smartphone]]></title>
+		<wp:post_id>1010</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[atlas-one-smartphone]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1010]]></guid>
+		<content:encoded><![CDATA[Balanced everyday smartphone combining crisp photography, 5G connectivity, and dependable battery endurance.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Everyday 5G smartphone with SKU AU-PHN-002.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="smartphones"><![CDATA[Smartphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-PHN-002]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[629.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[629.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[28]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Pulse Mini Smartphone]]></title>
+		<wp:post_id>1011</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pulse-mini-smartphone]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1011]]></guid>
+		<content:encoded><![CDATA[Compact one-handed smartphone delivering smooth performance without bulky dimensions.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Compact smartphone with SKU AU-PHN-003.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="smartphones"><![CDATA[Smartphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-PHN-003]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[499.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[499.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[45]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Edge Max Smartphone]]></title>
+		<wp:post_id>1012</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[edge-max-smartphone]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1012]]></guid>
+		<content:encoded><![CDATA[Large-screen phone engineered for mobile gaming, video editing, and extended battery runtime.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Large-screen smartphone with SKU AU-PHN-004.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="smartphones"><![CDATA[Smartphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-PHN-004]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[949.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[949.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[20]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Studio Headphones]]></title>
+		<wp:post_id>1013</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[studio-headphones]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1013]]></guid>
+		<content:encoded><![CDATA[Closed-back over-ear headphones with plush ear cushions and detailed acoustic clarity.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Over-ear headphones with SKU AU-AUD-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="headphones"><![CDATA[Headphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-AUD-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[199.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[199.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[60]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[AirBeat Earbuds]]></title>
+		<wp:post_id>1014</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[airbeat-earbuds]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1014]]></guid>
+		<content:encoded><![CDATA[Wireless in-ear earbuds with compact charging case, clear call mics, and snug fit.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Wireless earbuds with SKU AU-AUD-002.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="headphones"><![CDATA[Headphones]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-AUD-002]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[129.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[129.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[75]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[SoundBar Compact]]></title>
+		<wp:post_id>1015</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[soundbar-compact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1015]]></guid>
+		<content:encoded><![CDATA[Low-profile desktop and living-room soundbar delivering full-range audio in a clean housing.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Compact soundbar with SKU AU-AUD-003.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="speakers"><![CDATA[Speakers]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-AUD-003]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[179.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[179.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[24]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Wave Bluetooth Speaker]]></title>
+		<wp:post_id>1016</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wave-bluetooth-speaker]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1016]]></guid>
+		<content:encoded><![CDATA[Portable Bluetooth speaker with rugged casing, crisp vocals, and easy wireless pairing.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Portable Bluetooth speaker with SKU AU-AUD-004.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="speakers"><![CDATA[Speakers]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-AUD-004]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[119.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[119.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[55]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[FastCharge Adapter 65W]]></title>
+		<wp:post_id>1017</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[fastcharge-adapter-65w]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1017]]></guid>
+		<content:encoded><![CDATA[Compact 65W USB-C power adapter capable of fast-charging laptops, tablets, and phones.]]></content:encoded>
+		<excerpt:encoded><![CDATA[65W fast charger with SKU AU-ACC-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="chargers"><![CDATA[Chargers]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-ACC-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[49.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[49.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[90]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[USB-C Hub 7-in-1]]></title>
+		<wp:post_id>1018</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[usb-c-hub-7-in-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1018]]></guid>
+		<content:encoded><![CDATA[Multi-port USB-C dock adding HDMI output, USB-A ports, card slots, and pass-through charging.]]></content:encoded>
+		<excerpt:encoded><![CDATA[7-in-1 USB-C hub with SKU AU-ACC-002.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="usb-hubs"><![CDATA[USB Hubs]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-ACC-002]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[69.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[69.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[65]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Wireless Charging Pad]]></title>
+		<wp:post_id>1019</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wireless-charging-pad]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1019]]></guid>
+		<content:encoded><![CDATA[Slim Qi-compatible desk charging pad with non-slip surface and LED status indicator.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Qi wireless pad with SKU AU-ACC-003.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="chargers"><![CDATA[Chargers]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-ACC-003]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[39.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[39.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[80]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Travel Laptop Sleeve]]></title>
+		<wp:post_id>1020</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[travel-laptop-sleeve]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1020]]></guid>
+		<content:encoded><![CDATA[Padded water-resistant sleeve with accessory pocket for 14-inch to 16-inch laptops.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Padded laptop sleeve with SKU AU-ACC-004.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="cases-sleeves"><![CDATA[Cases & Sleeves]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-ACC-004]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[34.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[34.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[70]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[VisionView 27 Monitor]]></title>
+		<wp:post_id>1021</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-29 09:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[visionview-27-monitor]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[product]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<guid isPermaLink="false"><![CDATA[http://example.local/?post_type=product&p=1021]]></guid>
+		<content:encoded><![CDATA[27-inch IPS desktop monitor with adjustable stand, sharp text rendering, and USB-C input.]]></content:encoded>
+		<excerpt:encoded><![CDATA[27-inch IPS monitor with SKU AU-DSP-001.]]></excerpt:encoded>
+		<category domain="product_cat" nicename="monitors"><![CDATA[Monitors]]></category>
+		<category domain="product_type" nicename="simple"><![CDATA[simple]]></category>
+		<wp:postmeta><wp:meta_key><![CDATA[_sku]]></wp:meta_key><wp:meta_value><![CDATA[AU-DSP-001]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_regular_price]]></wp:meta_key><wp:meta_value><![CDATA[329.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_price]]></wp:meta_key><wp:meta_value><![CDATA[329.00]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_manage_stock]]></wp:meta_key><wp:meta_value><![CDATA[yes]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock]]></wp:meta_key><wp:meta_value><![CDATA[20]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_stock_status]]></wp:meta_key><wp:meta_value><![CDATA[instock]]></wp:meta_value></wp:postmeta>
+		<wp:postmeta><wp:meta_key><![CDATA[_atakanau_demo_managed]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+	</item>
+</channel>
+</rss>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Atakan Au Menu Demo</title>
+	<link>https://example.com</link>
+	<description>Hierarchical blog category demo content</description>
+	<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+	<!-- Branch 1: 5 levels -->
+	<wp:category>
+		<wp:term_id>9101</wp:term_id>
+		<wp:category_nicename>demo-technology</wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Technology]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9102</wp:term_id>
+		<wp:category_nicename>demo-computers</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-technology]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Computers]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9103</wp:term_id>
+		<wp:category_nicename>demo-hardware</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-computers]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Hardware]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9104</wp:term_id>
+		<wp:category_nicename>demo-processors</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-hardware]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Processors]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9105</wp:term_id>
+		<wp:category_nicename>demo-mobile-processors</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-processors]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Mobile Processors]]></wp:cat_name>
+	</wp:category>
+
+	<!-- Branch 2: 3 levels -->
+	<wp:category>
+		<wp:term_id>9106</wp:term_id>
+		<wp:category_nicename>demo-software</wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Software]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9107</wp:term_id>
+		<wp:category_nicename>demo-web</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-software]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Web]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9108</wp:term_id>
+		<wp:category_nicename>demo-wordpress</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-web]]></wp:category_parent>
+		<wp:cat_name><![CDATA[WordPress]]></wp:cat_name>
+	</wp:category>
+
+	<!-- Branch 3: 2 levels -->
+	<wp:category>
+		<wp:term_id>9109</wp:term_id>
+		<wp:category_nicename>demo-reviews</wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Reviews]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>9110</wp:term_id>
+		<wp:category_nicename>demo-hardware-reviews</wp:category_nicename>
+		<wp:category_parent><![CDATA[demo-reviews]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Hardware Reviews]]></wp:cat_name>
+	</wp:category>
+
+	<item>
+		<title><![CDATA[Level 1 Technology Overview]]></title>
+		<link>https://example.com/level-1-technology-overview/</link>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<wp:post_id>9201</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 00:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[level-1-technology-overview]]></wp:post_name>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<content:encoded><![CDATA[Top-level overview post for hierarchical category menu testing.]]></content:encoded>
+		<category domain="category" nicename="demo-technology"><![CDATA[Technology]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Level 3 Hardware Notes]]></title>
+		<link>https://example.com/level-3-hardware-notes/</link>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<wp:post_id>9202</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 00:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[level-3-hardware-notes]]></wp:post_name>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<content:encoded><![CDATA[Third-level hardware note under Computers and Technology.]]></content:encoded>
+		<category domain="category" nicename="demo-hardware"><![CDATA[Hardware]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Level 5 Mobile Processors Note]]></title>
+		<link>https://example.com/level-5-mobile-processors-note/</link>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<wp:post_id>9203</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 00:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[level-5-mobile-processors-note]]></wp:post_name>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<content:encoded><![CDATA[Fifth-level category post for deep hierarchy verification.]]></content:encoded>
+		<category domain="category" nicename="demo-mobile-processors"><![CDATA[Mobile Processors]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Level 3 WordPress Architecture Note]]></title>
+		<link>https://example.com/level-3-wordpress-architecture-note/</link>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<wp:post_id>9204</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 00:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[level-3-wordpress-architecture-note]]></wp:post_name>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<content:encoded><![CDATA[Third-level post under Software -> Web -> WordPress.]]></content:encoded>
+		<category domain="category" nicename="demo-wordpress"><![CDATA[WordPress]]></category>
+	</item>
+
+	<item>
+		<title><![CDATA[Level 2 Hardware Review Note]]></title>
+		<link>https://example.com/level-2-hardware-review-note/</link>
+		<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<wp:post_id>9205</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-29 00:00:00]]></wp:post_date>
+		<wp:post_name><![CDATA[level-2-hardware-review-note]]></wp:post_name>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<content:encoded><![CDATA[Second-level review post under Reviews -> Hardware Reviews.]]></content:encoded>
+		<category domain="category" nicename="demo-hardware-reviews"><![CDATA[Hardware Reviews]]></category>
+	</item>
+</channel>
+</rss>
