@@ -1,15 +1,15 @@
 {
   "name": "Quick Demo Importer",
   "slug": "quick-demo-importer",
-  "version": "1.0.0",
-  "download_url": "https://github.com/atakanau/quick-demo-importer/releases/download/v1.0.0/quick-demo-importer.zip",
+  "version": "1.0.1",
+  "download_url": "https://github.com/atakanau/quick-demo-importer/releases/download/v1.0.1/quick-demo-importer.zip",
   "homepage": "https://en.programs.com.tr/2026/10/one-click-quick-demo-importer-wp-plugin.html",
   "requires": "6.0",
-  "tested": "7.2",
+  "tested": "7.3",
   "requires_php": "8.0",
   "author": "Atakan Au",
   "sections": {
-    "description": "Import demo profiles into WordPress with a flexible pipeline.",
-    "changelog": "<h4>1.0.1</h4><ul><li>Bug fixes and improvements.</li></ul>"
+    "description": "Import demo profiles into WordPress using a flexible pipeline for themes, plugins, media, content, and site setup.",
+    "changelog": "<h4>1.0.1</h4><ul><li>Improved theme and plugin installation reliability.</li><li>Enhanced custom plugin ZIP handling, including plugin detection and duplicate installation prevention.</li><li>Added ZIP archive safety checks and destination folder conflict detection.</li></ul>"
   }
 }
